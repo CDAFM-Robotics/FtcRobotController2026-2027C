@@ -8,6 +8,7 @@ import com.cdarobotics.cdalib.tasks.SleepTask;
 import com.cdarobotics.cdalib.tasks.Task;
 import com.pedropathing.follower.Follower;
 import com.pedropathing.paths.Path;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 
 import org.firstinspires.ftc.teamcode.devices.FusedTurretAngleSource;
@@ -32,6 +33,7 @@ import org.firstinspires.ftc.teamcode.util.PoseStorage.Alliance;
 //   5. farShootToFarFlower: into the far flower, picking up and shooting at the same time;
 //   6. farFlowerToPark: parks.
 // No @Photon: PhotonCore swaps in motors without their configured type, reversing every goBILDA 5202 (drive included).
+@Disabled   // Dec 30 2026: hidden; remove this line to use it
 @Autonomous(name = "Red Garden", group = "0Competition")
 public class RedGardenAutonomous extends ModularOpMode {
 

@@ -6,6 +6,7 @@ import com.cdarobotics.cdalib.opmodes.ModularOpMode;
 import com.cdarobotics.cdalib.tasks.FollowPathTask;
 import com.cdarobotics.cdalib.tasks.SequentialTask;
 import com.pedropathing.follower.Follower;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 
 import org.firstinspires.ftc.teamcode.devices.FusedTurretAngleSource;
@@ -24,6 +25,7 @@ import org.firstinspires.ftc.teamcode.util.PoseStorage.Alliance;
 // Red Garden push auto: identical to Red Garden (shoot the preload from the Garden shoot pose), but the final trajectory
 // drives up the left column and shoves the adjacent robot into the loading zone instead of parking.
 // No @Photon: PhotonCore swaps in motors without their configured type, reversing every goBILDA 5202 (drive included).
+@Disabled   // Dec 30 2026: hidden; remove this line to use it
 @Autonomous(name = "Red Garden Push", group = "0Competition")
 public class RedGardenPushAutonomous extends ModularOpMode {
 

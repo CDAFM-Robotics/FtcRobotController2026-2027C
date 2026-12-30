@@ -1,5 +1,6 @@
 package org.firstinspires.ftc.teamcode.opmodes.autonomous;
 
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 
 import org.firstinspires.ftc.teamcode.util.PoseStorage.Alliance;
@@ -9,6 +10,7 @@ import org.firstinspires.ftc.teamcode.util.PoseStorage.Alliance;
 // 180 deg about its centre, so the robot is placed at the Blue spot that matches the Red start (the same spot seen
 // from the Blue side) and drives the Red paths; RedFlowerAutonomous turns the pose back for the auto-aim and for TeleOp.
 // Not run on the robot yet.
+@Disabled   // Dec 30 2026: hidden; remove this line to use it
 @Autonomous(name = "Blue Flower", group = "0Competition")
 public class BlueFlowerAutonomous extends RedFlowerAutonomous {
     @Override

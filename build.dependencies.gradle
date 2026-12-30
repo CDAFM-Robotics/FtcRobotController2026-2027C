@@ -13,15 +13,12 @@ dependencies {
     implementation 'org.firstinspires.ftc:Vision:12.0.0'
     implementation 'androidx.appcompat:appcompat:1.2.0'
 
-    // Pedro Pathing 3.0 — autonomous path following. Repositories are declared in settings.gradle
-    // (this project uses RepositoriesMode.FAIL_ON_PROJECT_REPOS); all three artifacts are now on
-    // Maven Central. Pedro 3 split the old single 'com.pedropathing:ftc' artifact into 'core' (pure
-    // pathing/math) + 'revhub' (the REV-hub hardware layer); 'revhub' pulls 'core' transitively.
-    // 'tuning' provides the AutoTune procedures registered in the pedropathing.Tuning class. The 2.x
-    // 'com.pedropathing:telemetry' artifact was removed — tuning now renders through AutoTune/Panels.
-    implementation 'com.pedropathing:revhub:3.0.1'
+    // Pedro Pathing itself (com.pedropathing:core + revhub) is not declared here: it arrives
+    // transitively through CDALib (see :TeamCode's build.gradle), which sets the version.
+    // 'tuning' is not part of CDALib; it provides the AutoTune procedures registered in the
+    // pedropathing.Tuning class.
     implementation 'com.pedropathing:tuning:1.0.1'
     // Panels — web dashboard/telemetry backend.
-    implementation 'com.bylazar:fullpanels:1.0.12'
+    implementation 'com.bylazar:fullpanels:1.0.21'
 }
 

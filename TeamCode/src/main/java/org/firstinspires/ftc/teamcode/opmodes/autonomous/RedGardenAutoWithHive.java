@@ -11,6 +11,7 @@ import com.cdarobotics.cdalib.tasks.Task;
 import com.cdarobotics.cdalib.tasks.WaitUntilTask;
 import com.pedropathing.follower.Follower;
 import com.pedropathing.paths.Path;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.util.ElapsedTime;
 import com.qualcomm.robotcore.util.RobotLog;
@@ -46,6 +47,7 @@ import org.firstinspires.ftc.teamcode.util.PoseStorage.Alliance;
 //      reach the CELL from there);
 //   6. farFlowerToParkShoot: backs out to PARK_SHOOT, which is inside the LOADING ZONE, and shoots from there.
 // No @Photon: PhotonCore swaps in motors without their configured type, reversing every goBILDA 5202 (drive included).
+@Disabled   // Dec 30 2026: hidden; remove this line to use it
 @Autonomous(name = "Red Garden with Hive", group = "0Competition")
 public class RedGardenAutoWithHive extends ModularOpMode {
 

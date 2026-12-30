@@ -37,8 +37,8 @@ dependencies {
     // even while that is happening.
     //
     // 'transitive = true' is required: artifact-only notation ('@ext') drops the library's own
-    // dependencies by default, and PedroPathing, Panels and PhotonFTC all arrive via CDALib.
-    implementation('com.github.CDAFM-Robotics:CDALib:v0.3.4@aar') {
+    // dependencies by default, and PedroPathing and Panels arrive via CDALib.
+    implementation('com.github.CDAFM-Robotics:CDALib:v0.4.0@aar') {
         transitive = true
     }
 }

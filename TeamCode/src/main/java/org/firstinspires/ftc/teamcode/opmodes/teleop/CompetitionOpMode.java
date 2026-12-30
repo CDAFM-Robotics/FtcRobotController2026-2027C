@@ -2,6 +2,7 @@ package org.firstinspires.ftc.teamcode.opmodes.teleop;
 
 import com.bylazar.configurables.annotations.Configurable;
 import com.cdarobotics.cdalib.opmodes.ModularOpMode;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
 import org.firstinspires.ftc.teamcode.subsystems.IntakeSubsystem;
@@ -44,6 +45,7 @@ import org.firstinspires.ftc.teamcode.util.LoopProfiler;
  */
 @Configurable
 // Competition TeleOp: a copy of WholeBotTest, synced Dec 11 2026. Keep the two in sync - test changes in WholeBotTest first.
+@Disabled   // Dec 30 2026: hidden; remove this line to use it
 @TeleOp(name = "Competition TeleOp", group = "0Competition")
 public class CompetitionOpMode extends ModularOpMode {
 

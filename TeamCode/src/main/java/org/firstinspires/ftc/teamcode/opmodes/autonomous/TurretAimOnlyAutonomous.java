@@ -2,6 +2,7 @@ package org.firstinspires.ftc.teamcode.opmodes.autonomous;
 
 import com.cdarobotics.cdalib.opmodes.ModularOpMode;
 import com.pedropathing.follower.Follower;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 
 import org.firstinspires.ftc.teamcode.devices.FusedTurretAngleSource;
@@ -18,6 +19,7 @@ import org.firstinspires.ftc.teamcode.util.PoseStorage.Alliance;
 // autos; no path is ever followed, so the wheels are never driven.
 // The turret is built and driven the same way as in Competition TeleOp.
 // No @Photon: PhotonCore swaps in motors without their configured type, reversing every goBILDA 5202 (drive included).
+@Disabled   // Dec 30 2026: hidden; remove this line to use it
 @Autonomous(name = "Turret Aim Only (Red Garden start)", group = "1Test")
 public class TurretAimOnlyAutonomous extends ModularOpMode {
 

@@ -12,6 +12,7 @@ import com.cdarobotics.cdalib.tasks.WaitUntilTask;
 import com.pedropathing.follower.Follower;
 import com.pedropathing.math.Pose;
 import com.pedropathing.paths.Path;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.util.ElapsedTime;
 import com.qualcomm.robotcore.util.RobotLog;
@@ -57,6 +58,7 @@ import org.firstinspires.ftc.teamcode.util.PoseStorage.Alliance;
 // pose is given it turned back (x -> 141.5 - x, y -> 141.5 - y, heading + 180): the auto-aim (FollowerPoseSource),
 // the pose handed to TeleOp, and the TurretAim log. Blue has not been tuned or run.
 // No @Photon: PhotonCore swaps in motors without their configured type, reversing every goBILDA 5202 (drive included).
+@Disabled   // Dec 30 2026: hidden; remove this line to use it
 @Autonomous(name = "Auto Menu", group = "0Competition")
 public class AutoMenuAutonomous extends ModularOpMode {
 
